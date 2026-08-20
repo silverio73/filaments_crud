@@ -1,0 +1,6 @@
+{
+  "name": "Silvério Oliveira Portfolio 3D",
+  "description": "Portfólio 3D interativo, PWA, Loja de Serviços digitais, Chat ao vivo com integração WhatsApp e Painel de Administração para Silvério Oliveira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
